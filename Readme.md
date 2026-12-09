@@ -16,11 +16,11 @@ About Me
 
 <br>
 
-<a href="https://www.google.com/search?q=https://github.com/your-username" title="My Profile"\>
-\<img height="180em" src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api%3Fusername%3Dyour-username%26theme%3Ddracula%26show\_icons%3Dtrue" /\>
-</a\>
+<a href="https://github.com/KULLANICI_ADIN" title="My Profile">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=KULLANICI_ADIN&theme=dracula&show_icons=true" />
+</a>
 
 ## Connect with me
 
-[]((https://www.linkedin.com/in/nisa-kardelen-ataman/))
-[](mailto:nisakardelena@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/nisa-kardelen-ataman/)
+- [Email](mailto:nisakardelena@gmail.com)
